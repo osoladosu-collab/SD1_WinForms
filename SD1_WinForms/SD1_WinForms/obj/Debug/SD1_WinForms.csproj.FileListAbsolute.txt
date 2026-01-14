@@ -1,0 +1,11 @@
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\bin\Debug\SD1_WinForms.exe.config
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\bin\Debug\SD1_WinForms.exe
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\bin\Debug\SD1_WinForms.pdb
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.csproj.AssemblyReference.cache
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.Form1.resources
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.Properties.Resources.resources
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.csproj.GenerateResource.cache
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.exe
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.pdb
+C:\Users\olawa\Desktop\Task 4\SD1_WinForms\SD1_WinForms\obj\Debug\SD1_WinForms.exe.config
